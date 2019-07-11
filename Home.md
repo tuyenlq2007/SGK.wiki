@@ -7,3 +7,10 @@ https://vndoc.com/bai-tap-tieng-anh-lop-3-moi-unit-1-hello/download
 https://loigiaihay.com/tieng-anh-lop-3-moi-c133.html
 
 
+https://baitapsgk.com/lop-3/sbt-tieng-anh-lop-3-moi/unit-2-what-is-your-name-ten-cua-ban-la-gi-trang-8-sach-bai-tap-tieng-anh-3-moi-complete-and-say-aloud-hoan-thanh-va-doc-to.html
+
+https://loigiaihay.com/lesson-1-unit-2-trang-12-13-sgk-tieng-anh-lop-3-c133a21125.html
+
+https://doctailieu.com/lesson-1-unit-2-sgk-tieng-anh-3
+
+
